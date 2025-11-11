@@ -1,0 +1,120 @@
+/* Paleta violeta */
+:root {
+    --violeta-claro: #d1b3ff;
+    --violeta-medio: #a366ff;
+    --violeta-oscuro: #6a0dad;
+    --blanco: #ffffff;
+    --gris-claro: #f2f2f2;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--gris-claro);
+    color: #333;
+}
+
+header {
+    background-color: var(--violeta-oscuro);
+    color: var(--blanco);
+    padding: 1rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.nav-categorias {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin-top: 1rem;
+    gap: 1.5rem;
+}
+
+.nav-categorias li a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-categorias li a:hover {
+    color: var(--violeta-claro);
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.producto {
+    background-color: var(--blanco);
+    border: 1px solid var(--violeta-claro);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.producto:hover {
+    transform: scale(1.03);
+}
+
+.producto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.producto h2 {
+    color: var(--violeta-oscuro);
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+}
+
+.producto p {
+    margin: 0.3rem 0;
+}
+
+.producto button {
+    background-color: var(--violeta-medio);
+    color: var(--blanco);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background-color 0.3s;
+}
+
+.producto button:hover {
+    background-color: var(--violeta-oscuro);
+}
+
+footer {
+    background-color: var(--violeta-claro);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+footer .redes {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.5rem;
+}
+
+footer .redes li a {
+    text-decoration: none;
+    color: var(--violeta-oscuro);
+    font-weight: bold;
+}

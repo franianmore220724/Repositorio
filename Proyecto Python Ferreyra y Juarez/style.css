@@ -1,0 +1,56 @@
+       body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fffaf3;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffb6c1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #ffd1dc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .sabores ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sabores li {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .galeria img,
+        .nuestros-sabores img {
+            width: 300px;
+            height: auto;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #ffb6c1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }

@@ -1,0 +1,16 @@
+[
+    {
+        "numero": "1",
+        "dni": "12",
+        "apellido": "f",
+        "nombre": "j",
+        "telefono": "11"
+    },
+    {
+        "numero": "001",
+        "dni": "49428109",
+        "apellido": "Juarez",
+        "nombre": "Francisco",
+        "telefono": "1138442986"
+    }
+]

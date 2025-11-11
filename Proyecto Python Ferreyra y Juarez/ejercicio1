@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Deportiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tienda Deportiva</h1>
+        <nav>
+            <ul class="nav-categorias">
+                <li><a href="#">Adidas</a></li>
+                <li><a href="#">Nike</a></li>
+                <li><a href="#">Jordan</a></li>
+                <li><a href="#">Puma</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="productos">
+            <article class="producto">
+                <img src="https://via.placeholder.com/200x250.png?text=Adidas+Camiseta" alt="Camiseta Adidas">
+                <h2>Camiseta Adidas</h2>
+                <p>Talles: S, M, L, XL</p>
+                <p>Precio: $35.000</p>
+                <button>Hacer Pedido</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://via.placeholder.com/200x250.png?text=Nike+Short" alt="Short Nike">
+                <h2>Short Nike</h2>
+                <p>Talles: M, L, XL</p>
+                <p>Precio: $28.000</p>
+                <button>Hacer Pedido</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://via.placeholder.com/200x250.png?text=Jordan+Zapatillas" alt="Zapatillas Jordan">
+                <h2>Zapatillas Jordan</h2>
+                <p>Talles: 38, 39, 40, 41, 42</p>
+                <p>Precio: $80.000</p>
+                <button>Hacer Pedido</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://via.placeholder.com/200x250.png?text=Puma+Buzo" alt="Buzo Puma">
+                <h2>Buzo Puma</h2>
+                <p>Talles: S, M, L</p>
+                <p>Precio: $45.000</p>
+                <button>Hacer Pedido</button>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Seguinos en Instagram:</p>
+        <ul class="redes">
+            <li><a href="https://instagram.com/tiendadeportiva">@tiendadeportiva</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
+
